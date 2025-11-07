@@ -1,0 +1,237 @@
+/* Blog Detail Page findsurrogate-frontend\components\pages\blogs\blog-detail.css*/
+.blog-wrapper {
+  color: #333;
+  line-height: 1.7;
+  background: #fff;
+  padding: 0 0 2rem;
+}
+
+/* Headings */
+.blog-wrapper h1 {
+  font-size: 2.25rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  margin-top: 2rem;
+}
+
+.blog-wrapper h2 {
+  font-size: 1.875rem;
+  color: #2c3e50;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.blog-wrapper h3 {
+  font-size: 1.5rem;
+  color: #34495e;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.blog-wrapper h4 {
+  font-size: 1.25rem;
+  color: #34495e;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.blog-wrapper h5 {
+  font-size: 1.125rem;
+  color: #34495e;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.blog-wrapper h6 {
+  font-size: 1rem;
+  color: #34495e;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.blog-wrapper p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+/* Lists */
+.blog-wrapper ul,
+.blog-wrapper ol {
+  list-style-position: inside;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.blog-wrapper ul {
+  list-style-type: disc;
+}
+
+.blog-wrapper ol {
+  list-style-type: decimal;
+}
+
+.blog-wrapper li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.blog-wrapper ul ul,
+.blog-wrapper ol ol,
+.blog-wrapper ul ol,
+.blog-wrapper ol ul {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+}
+
+/* Links */
+.blog-wrapper a {
+  color: #1AA6B7;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.blog-wrapper a:hover {
+  text-decoration: underline;
+}
+
+/* Images */
+.blog-wrapper img {
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Blockquotes */
+.blog-wrapper blockquote {
+  background-color: #f8f9fa;
+  border-left: 5px solid #1AA6B7;
+  padding: 16px 20px;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* Code blocks */
+.blog-wrapper pre {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  padding: 16px;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.blog-wrapper code {
+  background-color: #f8f9fa;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: #e83e8c;
+}
+
+.blog-wrapper pre code {
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+/* Tables */
+.blog-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-wrapper th,
+.blog-wrapper td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.blog-wrapper th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+}
+
+.blog-wrapper tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+/* Horizontal rules */
+.blog-wrapper hr {
+  border: none;
+  height: 2px;
+  background-color: #e9ecef;
+  margin: 2rem 0;
+}
+
+/* Strong and emphasis */
+.blog-wrapper strong {
+  font-weight: 700;
+}
+
+.blog-wrapper em {
+  font-style: italic;
+}
+
+/* Note/Alert styles for divs with specific classes */
+.blog-wrapper .note,
+.blog-wrapper .alert {
+  background-color: #eafaf1;
+  border-left: 5px solid #27ae60;
+  padding: 12px 16px;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.blog-wrapper .warning {
+  background-color: #fff3cd;
+  border-left: 5px solid #ffc107;
+  padding: 12px 16px;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.blog-wrapper .error {
+  background-color: #f8d7da;
+  border-left: 5px solid #dc3545;
+  padding: 12px 16px;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+/* Video embeds */
+.blog-wrapper iframe {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+/* Figure and figcaption */
+.blog-wrapper figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.blog-wrapper figcaption {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+  font-style: italic;
+}

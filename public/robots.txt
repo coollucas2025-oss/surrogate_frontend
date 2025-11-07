@@ -1,0 +1,25 @@
+User-agent: *
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /memberships/
+
+Allow: /agencies$
+Allow: /agencies/$
+Disallow: /agencies/*
+Disallow: /agencies?*
+
+Allow: /surrogates$
+Allow: /surrogates/$
+Disallow: /surrogates/*
+Disallow: /surrogates?*  
+
+Allow: /parents$
+Allow: /parents/$
+Disallow: /parents/*
+Disallow: /parents?*
+
+Sitemap: https://findsurrogate.com/sitemap.xml

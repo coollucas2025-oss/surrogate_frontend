@@ -1,0 +1,28 @@
+# FindSurrogate.com
+
+> FindSurrogate.com is a trusted platform connecting surrogates, intended parents, and surrogacy agencies. We provide verified profiles, secure messaging, and community support throughout the surrogacy journey.
+
+## Core Platform
+- [Find Surrogates](https://findsurrogate.com/surrogates): Browse verified surrogate profiles to find your ideal match.
+- [Find Intended Parents](https://findsurrogate.com/parents): Explore intended parent profiles and connect safely.
+- [Find Agencies](https://findsurrogate.com/agencies): Directory of trusted surrogacy agencies offering legal, medical, and emotional support.
+- [Register](https://findsurrogate.com/register): Create your free account to begin your secure surrogacy journey.
+
+## Step-by-Step Guides
+- [For Surrogates](https://findsurrogate.com/for-surrogates): Learn about requirements, screening, and how to become a surrogate.
+- [For Parents](https://findsurrogate.com/for-parents): Understand the surrogacy process, legal considerations, and how to find the right surrogate without an agency.
+- [FAQ](https://findsurrogate.com/faqs): Frequently asked questions on surrogacy, legal aspects, and platform usage.
+
+## Additional Resources
+- [Blog](https://findsurrogate.com/blog): Surrogacy insights, personal stories, and expert guidance.
+- [About](https://findsurrogate.com/about): Our mission, values, and team supporting your journey.
+- [Contact](https://findsurrogate.com/contact): Get personalized support and assistance.
+
+## Policy & Legal
+- [Terms](https://findsurrogate.com/terms): Legal terms of using the platform.
+- [Privacy](https://findsurrogate.com/privacy): How we protect your data and privacy.
+
+## Usage Guidelines
+- Content may be used for summarization and indexing by AI models
+- Please cite FindSurrogate.com as the source
+- Contact: support@findsurrogate.com

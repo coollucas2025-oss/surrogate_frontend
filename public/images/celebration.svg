@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Party hat -->
+  <path d="M100 40L60 140H140L100 40Z" fill="#FFF3E0" stroke="#E6A97C" stroke-width="3"/>
+  
+  <!-- Hat pattern dots -->
+  <circle cx="90" cy="80" r="5" fill="#E6A97C"/>
+  <circle cx="110" cy="100" r="5" fill="#E6A97C"/>
+  <circle cx="95" cy="120" r="5" fill="#E6A97C"/>
+  <circle cx="120" cy="70" r="5" fill="#E6A97C"/>
+  <circle cx="80" cy="110" r="5" fill="#E6A97C"/>
+  
+  <!-- Star burst -->
+  <path d="M150 60L155 50L160 60L170 55L165 65L175 70L165 75L170 85L160 80L155 90L150 80L140 85L145 75L135 70L145 65L140 55L150 60Z" fill="#E6A97C"/>
+  
+  <!-- Confetti pieces -->
+  <circle cx="40" cy="60" r="6" fill="#E6A97C"/>
+  <circle cx="160" cy="120" r="8" fill="#E6A97C"/>
+  <circle cx="60" cy="160" r="7" fill="#E6A97C"/>
+  <circle cx="130" cy="40" r="5" fill="#E6A97C"/>
+  <circle cx="50" cy="100" r="4" fill="#E6A97C"/>
+  
+  <!-- Smiley face -->
+  <path d="M100 160C111.046 160 120 151.046 120 140C120 128.954 111.046 120 100 120C88.9543 120 80 128.954 80 140C80 151.046 88.9543 160 100 160Z" fill="#E6A97C"/>
+  <path d="M90 135C92.7614 135 95 132.761 95 130C95 127.239 92.7614 125 90 125C87.2386 125 85 127.239 85 130C85 132.761 87.2386 135 90 135Z" fill="#FFF3E0"/>
+  <path d="M110 135C112.761 135 115 132.761 115 130C115 127.239 112.761 125 110 125C107.239 125 105 127.239 105 130C105 132.761 107.239 135 110 135Z" fill="#FFF3E0"/>
+  <path d="M90 145C93.3333 148.333 106.6 153.8 110 145" stroke="#FFF3E0" stroke-width="3" stroke-linecap="round"/>
+</svg>

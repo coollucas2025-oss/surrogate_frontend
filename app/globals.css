@@ -1,0 +1,614 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Extrabold.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Extrabold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Black.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Black.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Regular.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Thin.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Thin.woff") format("woff");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Light.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Medium.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Bold.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Bold.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("./../public/fonts/CabinetGrotesk-Extralight.woff2") format("woff2"),
+    url("./../public/fonts/CabinetGrotesk-Extralight.woff") format("woff");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-Black.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-Black.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-Italic.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-Italic.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-BoldItalic.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-BoldItalic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-BlackItalic.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-BlackItalic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-Bold.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-Light.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-Medium.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-MediumItalic.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-MediumItalic.woff") format("woff");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-Regular.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./../public/fonts/Satoshi-LightItalic.woff2") format("woff2"),
+    url("./../public/fonts/Satoshi-LightItalic.woff") format("woff");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    @apply font-satoshi font-normal;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-ui-gray-200;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-teal rounded-lg;
+  }
+
+  input[type="password"]::-ms-reveal,
+  input[type="password"]::-ms-clear {
+    @apply hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-cabinetGrotesk font-extrabold leading-[120%] text-deep-blue;
+  }
+
+  h1 {
+    @apply text-[clamp(2rem,1.4902rem+2.0915vw,4rem)];
+  }
+  h2 {
+    @apply text-[clamp(2.1875rem,1.8529rem+1.3725vw,3.5rem)];
+  }
+  h3 {
+    @apply text-[clamp(2rem,0.75rem+4vw,3rem)];
+  }
+  h4 {
+    @apply text-[clamp(1.5rem,1.2451rem+1.0458vw,2.5rem)];
+  }
+  h5 {
+    @apply text-[clamp(1.5rem,0.875rem+2vw,2rem)];
+  }
+  h6 {
+    @apply text-[24px];
+  }
+  p {
+    @apply leading-[150%] text-deep-blue;
+  }
+  label {
+    @apply text-deep-blue font-medium;
+  }
+  li {
+    @apply text-deep-blue;
+  }
+}
+
+/* Font Classes */
+
+.font-sat {
+  font-family: "Satoshi", sans-serif !important;
+}
+
+.font-cab {
+  font-family: "Cabinet Grotesk", sans-serif !important;
+}
+
+/* animated header */
+header {
+  transition: all 0.3s ease;
+}
+
+.animate-header {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  backdrop-filter: saturate(180%) blur(10px);
+}
+
+.footer-top {
+  border-top: 1px solid #002d40;
+}
+
+.css-f9xk7s-control {
+  border: 1px solid #eaeaea !important;
+  outline: none !important;
+  width: 100%;
+  font-weight: 500;
+  border-radius: 8px !important;
+  font-family: "Satoshi", sans-serif !important;
+  background: transparent !important;
+}
+
+/* Accessibility improvements - SEO-friendly screen reader only class */
+.accessibility-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  border: 0 !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+}
+
+/* Alternative approach using transform instead of height:0 */
+.sr-only-alt {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  border: 0 !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  transform: scale(0) !important;
+}
+
+/* Utility classes to replace common inline styles */
+.object-fit-contain {
+  object-fit: contain;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+.hidden-element {
+  display: none;
+}
+
+.border-coral-red {
+  border-color: #ff414d;
+}
+
+.bg-coral-red {
+  background-color: #ff414d;
+}
+
+.shadow-custom {
+  box-shadow: 0px 1px 6px 2px rgba(16, 24, 40, 0.09);
+}
+
+/* Dynamic width utility for progress bars */
+.progress-bar {
+  transition: width 0.3s ease;
+}
+
+/* Chat input overflow utilities */
+.chat-input-auto {
+  overflow: auto;
+}
+
+.chat-input-hidden {
+  overflow: hidden;
+}
+
+/* Dynamic width utility using CSS custom properties */
+.progress-bar-dynamic {
+  width: var(--progress-width, 0%);
+  transition: width 0.3s ease;
+}
+
+/* Code editor utilities */
+.font-code {
+  font-family: "Fira Code", "Consolas", "Monaco", monospace;
+  tab-size: 2;
+}
+
+.leading-relaxed {
+  line-height: 1.5;
+}
+
+/* Next.js Image fill replacement utilities */
+.image-fill {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  color: transparent;
+}
+
+.image-fill-cover {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  color: transparent;
+  object-fit: cover;
+}
+
+.image-fill-contain {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  color: transparent;
+  object-fit: contain;
+}
+
+/* collapse start */
+.ReactCollapse--collapse {
+  transition: height 500ms;
+}
+/* collapse end */
+
+/* swiper custom pagination start */
+.ui-pagination .swiper-pagination-bullet {
+  height: 8px;
+  width: 8px;
+  background-color: #fff;
+  border-radius: 8px;
+  opacity: 1;
+  transition: all 0.3s;
+}
+.ui-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  width: 100px;
+  background-color: #fff;
+}
+
+@layer utilities {
+  .ui-pagination--2 .swiper-pagination-bullet {
+    @apply !bg-dark-teal;
+  }
+  .ui-pagination--2 .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    @apply !w-2 !bg-coral-red;
+  }
+  .ui-next,
+  .ui-prev {
+    @apply md:h-12 h-10 md:w-12 text-sm md:text-lg w-10 rounded-full border border-coral-red grid place-items-center text-coral-red hover:bg-coral-red hover:text-white transition-colors duration-300;
+  }
+
+  .ui-shadow {
+    @apply shadow-[0px_4px_12px_0px_rgba(0,0,0,0.10)];
+  }
+  .ui-shadow-2 {
+    @apply shadow-[0px_6px_15px_rgba(0,0,0,0.4)];
+  }
+
+  /* Custom scrollbar styles */
+  .scrollbar-transparent::-webkit-scrollbar {
+    width: 8px; /* You can adjust the width of the scrollbar */
+  }
+
+  .scrollbar-transparent::-webkit-scrollbar-track {
+    background: transparent; /* Track is transparent */
+  }
+
+  .scrollbar-transparent::-webkit-scrollbar-thumb {
+    background: transparent; /* Thumb is transparent */
+    border-radius: 10px; /* Optional: makes the thumb rounded */
+  }
+
+  /* For Firefox */
+  .scrollbar-transparent {
+    scrollbar-width: thin; /* Makes the scrollbar thin */
+    scrollbar-color: transparent transparent; /* Transparent thumb and track for Firefox */
+  }
+}
+
+/* swiper custom pagination end */
+
+.content-wrapper {
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* Headings */
+.content-wrapper h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.content-wrapper h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.content-wrapper h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.content-wrapper h4 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.content-wrapper h5 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.content-wrapper h6 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* Paragraphs */
+.content-wrapper p {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+
+/* Links */
+.content-wrapper a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0070f3;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+.content-wrapper a:hover {
+  color: #0050c3;
+  text-decoration: underline;
+}
+
+img[data-lazy="true"] {
+  content-visibility: auto;
+}
+
+/* Lists */
+.content-wrapper ul,
+.content-wrapper ol {
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+.content-wrapper ul {
+  list-style-type: disc;
+}
+
+.content-wrapper ol {
+  list-style-type: decimal;
+}
+
+.content-wrapper li {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Blockquotes */
+.content-wrapper blockquote {
+  border-left: 4px solid #0070f3;
+  padding-left: 16px;
+  font-style: italic;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+/* Images */
+.content-wrapper img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+[data-percent] .progress-bar-dynamic {
+  width: attr(data-percent percentage);
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  .content-wrapper h1 {
+    font-size: 32px;
+  }
+  .content-wrapper h2 {
+    font-size: 28px;
+  }
+  .content-wrapper h3 {
+    font-size: 24px;
+  }
+  .content-wrapper h4 {
+    font-size: 20px;
+  }
+  .content-wrapper h5 {
+    font-size: 18px;
+  }
+  .content-wrapper h6 {
+    font-size: 16px;
+  }
+  .content-wrapper p,
+  .content-wrapper a,
+  .content-wrapper li {
+    font-size: 14px;
+  }
+}
+.content-wrapper hr {
+  border: none;
+  height: 2px;
+  background: #f4f4f4;
+  margin: 24px 0;
+}
+
+.content-wrapper pre {
+  background: #f4f4f4;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+.content-wrapper code {
+  font-family: "Fira Code", monospace;
+  background: #eee;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* Tooltip styles - ADD THIS TO THE END OF YOUR globals.css */
+.ui-tooltip-primary {
+  width: 300px !important;
+  background-color: #00415c !important;
+  font-size: 14px !important;
+  color: #fff !important;
+  z-index: 9999 !important;
+}
+
+.ui-tooltip-profile {
+  width: 320px !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+  z-index: 9999 !important;
+}
+
+.ui-tooltip-profile.mobile {
+  transform: translateX(0) !important;
+}
+
+.ui-tooltip-profile.desktop {
+  transform: translateX(-210px) !important;
+}
